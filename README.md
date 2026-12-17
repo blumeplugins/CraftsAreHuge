@@ -3,6 +3,12 @@ Minecraft mod access repository for CraftsAreHuge
 
 <!-- BLUMECORE-MANAGED-START -->
 
+# BlumeCore: Anko
+<!-- BLUMECORE-YOUTUBER:va3GgOltpiObLQDnpWr5:START -->
+1f434f1b-1869-4e97-bba5-2652eff084d9
+54d775aa-4a72-462c-85e3-68f01c4e7c91
+<!-- BLUMECORE-YOUTUBER:va3GgOltpiObLQDnpWr5:END -->
+
 # BlumeCore: DektivYT
 <!-- BLUMECORE-YOUTUBER:Fq5s22gIqPTxGJRVLfeB:START -->
 2c6019ff-0d1b-4e19-a9c8-7e8659e0cf33
